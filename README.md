@@ -1,0 +1,2 @@
+# gitadii
+praqctice of git
